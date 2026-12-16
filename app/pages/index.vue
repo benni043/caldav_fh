@@ -220,7 +220,7 @@
 				:class="{ 'ml-auto': !loading && !error, 'ml-4': loading || error }"
 			>
 				<NuxtLink
-					:to="'https://lia.coffee/#fh-menu'"
+					:to="'https://lia.coffee/pages/lia-fh-1200#weekly-menu'"
 					external
 					target="_blank"
 					class="flex gap-0.5 items-center ml-6"

@@ -77,6 +77,10 @@ export const taskLineIds: UrlId[] = [
 		id: "86d7b82c-5c70-4791-b251-6eb93c596ce0",
 		lesson: "DIGSYS-ILV",
 	},
+	{
+		id: "aa4287db-a9f3-4afc-b3d9-bce36fb82bdd",
+		lesson: "ASTEC-ILV",
+	},
 ];
 
 export const moodleIds: UrlId[] = [
@@ -107,5 +111,9 @@ export const moodleIds: UrlId[] = [
 	{
 		id: "34360",
 		lesson: "DIGSYS-ILV",
+	},
+	{
+		id: "34544",
+		lesson: "ASTEC-ILV",
 	},
 ];
